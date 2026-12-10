@@ -1,2 +1,2 @@
-del bild02.jpg
-del bild03.jpg
+del /bild02.jpg
+del /bild03.jpg
