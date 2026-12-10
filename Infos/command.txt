@@ -1,2 +1,3 @@
 del /bild02.jpg
 del /bild03.jpg
+del /bild05.jpg
