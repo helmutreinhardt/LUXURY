@@ -1,2 +1,3 @@
 del /bild02.jpg
 del /bild03.jpg
+ren /luxury.jpg /bild5.jpg
